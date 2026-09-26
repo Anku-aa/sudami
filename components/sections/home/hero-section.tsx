@@ -34,7 +34,7 @@ export function HeroSection() {
         >
           <Image
             alt="Sudami Analyctro Technologies logo"
-            className="h-auto w-[320px] object-contain sm:w-[360px] lg:w-[400px] translate-x-24"
+            className="mx-auto h-auto w-full max-w-[20rem] object-contain sm:max-w-none sm:w-[360px] lg:w-[400px] lg:translate-x-24"
             height={1024}
             width={1024}
             src="/images/logo.png"
