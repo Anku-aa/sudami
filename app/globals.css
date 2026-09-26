@@ -1,26 +1,53 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
-}
-
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ink: var(--color-ink);
+  --color-surface: var(--color-surface);
+  --color-surface-raised: var(--color-surface-raised);
+  --color-surface-subtle: var(--color-surface-subtle);
+  --color-text-muted: var(--color-text-muted);
+  --color-border: var(--color-border);
+  --color-border-strong: var(--color-border-strong);
+  --color-accent: var(--color-accent);
+  --color-accent-hover: var(--color-accent-hover);
+  --color-focus: var(--color-focus);
+  --font-sans: Arial, Helvetica, sans-serif;
+  --font-mono: "SFMono-Regular", Consolas, "Liberation Mono", monospace;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+:root {
+  /* Color */
+  --color-ink: #071a25;
+  --color-surface: #f4f6f6;
+  --color-surface-raised: #ffffff;
+  --color-surface-subtle: #eaf0f1;
+  --color-text-muted: #53646d;
+  --color-border: #d6e0e1;
+  --color-border-strong: #aebdc1;
+  --color-accent: #a47a3f;
+  --color-accent-hover: #835e2e;
+  --color-accent-on-dark: #d4b37a;
+  --color-accent-foreground: #ffffff;
+  --color-focus: #a47a3f;
+
+  /* Layout */
+  --container-max: 76rem;
+  --page-gutter: clamp(1.25rem, 4vw, 4rem);
+  --section-space: clamp(3.5rem, 8vw, 7rem);
+  --section-space-compact: clamp(2.5rem, 5vw, 4.5rem);
+  --radius-card: 0.75rem;
+  --radius-button: 0.375rem;
+  --shadow-elevated: 0 14px 30px rgb(7 26 37 / 12%);
+  --transition-fast: 160ms ease-out;
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+* { border-color: var(--color-border); }
+html { background: var(--color-surface); scroll-behavior: smooth; }
+body { min-width: 320px; background: var(--color-surface); color: var(--color-ink); font-family: Arial, Helvetica, sans-serif; }
+::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
+:focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; }
 }
