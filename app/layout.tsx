@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { SiteFooter } from "@/components/layout/site-footer";
+import { SpeedInsights } from '@vercel/speed-insights/next';
 import { SiteHeader } from "@/components/layout/site-header";
 import { company } from "@/data/company";
 import "./globals.css";
@@ -17,6 +18,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <SpeedInsights />
         <LocatorSetup />
       </body>
     </html>
