@@ -28,7 +28,12 @@ export function SiteFooter() {
           </address>
         </section>
       </Container>
-      <div className="border-t border-white/15"><Container className="py-5 text-xs text-white/50">© {new Date().getFullYear()} {company.legalName}</Container></div>
+      <div className="border-t border-white/15">
+        <Container className="flex flex-col gap-3 py-5 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
+          <span>© {new Date().getFullYear()} {company.legalName}</span>
+          <Link className="w-fit transition-colors hover:text-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]" href="/privacy">Privacy</Link>
+        </Container>
+      </div>
     </footer>
   );
 }

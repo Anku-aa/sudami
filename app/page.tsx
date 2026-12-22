@@ -7,7 +7,7 @@ import { HeroSection } from "@/components/sections/home/hero-section";
 import { TechnicalExpertiseSection } from "@/components/sections/home/technical-expertise-section";
 
 export const metadata: Metadata = {
-  title: { absolute: "Sudami Analyctro Technologies | Aerospace & Defence Engineering" },
+  title: { absolute: "Sudami Analyctro | Aerospace & Defence" },
   description: "End-to-end avionics solutions for aerospace and defense, spanning system architecture, embedded software, AI-ML, test equipment, and reliability engineering.",
 };
 
