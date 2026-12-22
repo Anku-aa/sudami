@@ -11,13 +11,13 @@ export function ProductsGrid() {
           <h1 className="text-4xl font-semibold tracking-tight text-[var(--color-ink)] sm:text-5xl">Products</h1>
         </div>
         <div className="grid gap-5 md:grid-cols-2 xl:grid-cols-3">
-          {products.map((product) => (
-            <Reveal className="h-full" key={product.partNumber}>
-              <article className="flex h-full flex-col overflow-hidden border bg-[var(--color-surface-raised)]">
+          {products.map((product, index) => (
+            <Reveal className="h-full" delay={index * 0.07} key={product.partNumber}>
+              <article className="group flex h-full flex-col overflow-hidden border bg-[var(--color-surface-raised)] transition-[border-color,transform,box-shadow] duration-300 ease-out hover:-translate-y-1 hover:border-[var(--color-accent)] hover:shadow-[var(--shadow-elevated)]">
                 <div className="border-b bg-[var(--color-surface-subtle)] p-4">
                   <Image
                     alt={product.imageAlt}
-                    className="aspect-[1.95/1] h-auto w-full object-contain"
+                    className="aspect-[1.95/1] h-auto w-full object-contain transition-transform duration-500 ease-out group-hover:scale-[1.035]"
                     height={897}
                     sizes="(max-width: 767px) calc(100vw - 2.5rem), (max-width: 1279px) calc(50vw - 3rem), 24rem"
                     src={product.image}
