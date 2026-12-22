@@ -1,3 +1,11 @@
-import { PagePlaceholder } from "@/components/sections/page-placeholder";
+import type { Metadata } from "next";
+import { MechanicalDesignAnalysisPage } from "@/components/sections/capabilities/mechanical-design-analysis-page";
 
-export default function MechanicalDesignPage() { return <PagePlaceholder title="Mechanical Design & Analysis" />; }
+export const metadata: Metadata = {
+  title: "Mechanical Design & Analysis",
+  description: "Mechanical design and analysis support spanning enclosures, modelling and drawings, structural analysis, and thermal and vibration analysis.",
+};
+
+export default function MechanicalDesignRoute() {
+  return <MechanicalDesignAnalysisPage />;
+}

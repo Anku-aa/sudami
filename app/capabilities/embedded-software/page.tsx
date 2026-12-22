@@ -1,3 +1,11 @@
-import { PagePlaceholder } from "@/components/sections/page-placeholder";
+import type { Metadata } from "next";
+import { EmbeddedSoftwareDevelopmentPage } from "@/components/sections/capabilities/embedded-software-development-page";
 
-export default function EmbeddedSoftwarePage() { return <PagePlaceholder title="Embedded Software Development" />; }
+export const metadata: Metadata = {
+  title: "Embedded Software Development",
+  description: "We develop embedded software solutions for aerospace and defence applications, covering software architecture, device drivers, avionics communication protocols, image processing and real-time systems.Our expertise includes ARM-based systems, embedded processors, hardware interfaces and airborne software development.",
+};
+
+export default function EmbeddedSoftwareRoute() {
+  return <EmbeddedSoftwareDevelopmentPage />;
+}

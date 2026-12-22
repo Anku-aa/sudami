@@ -3,6 +3,7 @@ import { SiteFooter } from "@/components/layout/site-footer";
 import { SiteHeader } from "@/components/layout/site-header";
 import { company } from "@/data/company";
 import "./globals.css";
+import { LocatorSetup } from "@/components/LocatorSetup";
 
 export const metadata: Metadata = {
   title: { default: "Sudami Analyctro Technologies | Aerospace & Defence Engineering", template: "%s | Sudami Analyctro Technologies" },
@@ -16,6 +17,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <SiteHeader />
         <main className="flex-1">{children}</main>
         <SiteFooter />
+        <LocatorSetup />
       </body>
     </html>
   );

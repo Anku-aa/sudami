@@ -57,7 +57,7 @@ export function PrimaryNavigation() {
             aria-controls="capabilities-menu"
             aria-expanded={isCapabilitiesOpen}
             className={cn(
-              "relative inline-flex min-h-10 items-center gap-1 rounded-[var(--radius-button)] px-3 text-sm font-semibold tracking-[0.01em] text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-px after:bg-[var(--color-accent)] after:opacity-0 after:transition-opacity hover:after:opacity-60",
+              "relative inline-flex min-h-10 items-center gap-1 rounded-[var(--radius-button)] px-3 text-m font-semibold tracking-[0.01em] text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-px after:bg-[var(--color-accent)] after:opacity-0 after:transition-opacity hover:after:opacity-60",
               isCapabilitiesActive && "text-[var(--color-ink)] after:opacity-100",
             )}
             onClick={() => setCapabilitiesOpenPathname((openPathname) => openPathname === pathname ? null : pathname)}
@@ -79,7 +79,7 @@ export function PrimaryNavigation() {
                 <Link className="block rounded-[var(--radius-button)] px-3 py-2 text-sm font-semibold text-[var(--color-ink)] hover:bg-[var(--color-surface-subtle)]" href={capabilitiesNavigationItem.href} onClick={closeAllMenus}>All capabilities</Link>
                 <div className="my-1 border-t" />
                 {services.map((service) => (
-                  <Link className="block rounded-[var(--radius-button)] px-3 py-2 text-sm text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)]" href={service.href} key={service.slug} onClick={closeAllMenus}>{service.name}</Link>
+                  <Link className="block rounded-[var(--radius-button)] px-3 py-2 text-m text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)]" href={service.href} key={service.slug} onClick={closeAllMenus}>{service.name}</Link>
                 ))}
               </motion.div>
             )}
@@ -130,7 +130,7 @@ function DesktopLink({ href, label, isActive }: { href: string; label: string; i
   return (
     <Link
       className={cn(
-        "relative inline-flex min-h-10 items-center rounded-[var(--radius-button)] px-3 text-sm font-semibold tracking-[0.01em] text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-px after:bg-[var(--color-accent)] after:opacity-0 after:transition-opacity hover:after:opacity-60",
+        "relative inline-flex min-h-10 items-center rounded-[var(--radius-button)] px-3 text-m font-semibold tracking-[0.01em] text-[var(--color-text-muted)] transition-colors hover:bg-[var(--color-surface-subtle)] hover:text-[var(--color-ink)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)] after:absolute after:bottom-1 after:left-3 after:right-3 after:h-px after:bg-[var(--color-accent)] after:opacity-0 after:transition-opacity hover:after:opacity-60",
         isActive && "text-[var(--color-ink)] after:opacity-100",
       )}
       href={href}

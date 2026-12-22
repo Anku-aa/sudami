@@ -11,7 +11,7 @@ export function CoreValuesSection() {
         <div className="mt-12 grid border-l border-t sm:grid-cols-2 lg:grid-cols-4">
           {company.values.map((value, index) => (
             <Reveal className="min-h-36 border-b border-r p-6" key={value}>
-              <p className="font-mono text-xs tracking-[0.12em] text-[var(--color-accent)]">0{index + 1}</p>
+              <p className="font-mono text-s tracking-[0.12em] text-[var(--color-accent)]">0{index + 1}</p>
               <h3 className="mt-8 text-xl font-semibold text-[var(--color-ink)]">{value}</h3>
             </Reveal>
           ))}

@@ -25,11 +25,11 @@ export function CapabilitiesSection() {
             const Icon = serviceIcons[service.slug];
             return (
               <Reveal key={service.slug}>
-                <Link className="group flex min-h-60 flex-col bg-[var(--color-surface-raised)] p-7 transition-colors hover:bg-[var(--color-surface-subtle)] focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[var(--color-focus)]" href={service.href}>
+                <Link className="group flex h-full min-h-60 flex-col bg-[var(--color-surface-raised)] p-7 transition-colors hover:bg-[var(--color-surface-subtle)] focus-visible:z-10 focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[var(--color-focus)]" href={service.href}>
                   <Icon aria-hidden="true" className="size-5 text-[var(--color-accent)]" />
                   <h3 className="mt-12 text-xl font-semibold tracking-tight text-[var(--color-ink)]">{service.name}</h3>
                   <p className="mt-3 text-sm leading-6 text-[var(--color-text-muted)]">{service.description}</p>
-                  <span className="mt-6 inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-accent)]">View capability <ArrowRight aria-hidden="true" className="size-4" /></span>
+                  <span className="mt-auto inline-flex items-center gap-2 text-sm font-semibold text-[var(--color-ink)] group-hover:text-[var(--color-accent)]">View capability <ArrowRight aria-hidden="true" className="size-4" /></span>
                 </Link>
               </Reveal>
             );
