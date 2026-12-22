@@ -47,6 +47,9 @@ body { min-width: 320px; background: var(--color-surface); color: var(--color-in
 ::selection { background: color-mix(in srgb, var(--color-accent) 30%, transparent); }
 :focus-visible { outline: 2px solid var(--color-focus); outline-offset: 3px; }
 
+::view-transition-old(root),
+::view-transition-new(root) { animation-duration: 260ms; }
+
 @keyframes technical-grid-drift {
   from { background-position: 0 0; }
   to { background-position: 3rem 3rem; }

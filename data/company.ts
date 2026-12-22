@@ -17,7 +17,7 @@ export const company = {
   ],
   contact: {
     phone: "+91-9919299851",
-    email: "info.sudamianalyctro@gmail.com",
+    email: "info@sudamianalyctro.com",
     address: ["1256 Sarosa Bharosa", "Lucknow UP 226008", "India"],
   },
   values: ["Integrity", "Innovation", "Quality", "Commitment"],

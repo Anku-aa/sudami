@@ -7,7 +7,7 @@ export function CoreValuesSection() {
   return (
     <section className="bg-[var(--color-surface-raised)] py-[var(--section-space)]">
       <Container>
-        <SectionHeading eyebrow="CORE VALUES" title="A clear engineering foundation." />
+        <SectionHeading eyebrow="04 / CORE VALUES" title="A clear engineering foundation." />
         <div className="mt-12 grid border-l border-t sm:grid-cols-2 lg:grid-cols-4">
           {company.values.map((value, index) => (
             <Reveal className="min-h-36 border-b border-r p-6" key={value}>

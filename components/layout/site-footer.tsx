@@ -8,10 +8,11 @@ export function SiteFooter() {
   const footerNavigation = [...primaryNavigationItems.slice(0, 2), capabilitiesNavigationItem, ...primaryNavigationItems.slice(2)];
 
   return (
-    <footer className="border-t border-white/15 bg-[var(--color-ink)] text-white">
+    <footer className="border-t border-white/15 bg-[#050d13] text-white">
       <Container className="grid gap-10 py-[var(--section-space)] sm:grid-cols-2 lg:grid-cols-[1.35fr_0.8fr_1fr_1.1fr]">
         <section aria-labelledby="footer-company">
-          <h2 className="text-sm font-semibold tracking-[0.1em]" id="footer-company">{company.legalName.toUpperCase()}</h2>
+          <p className="font-mono text-xs tracking-[0.2em] text-[var(--color-accent-on-dark)]">SAT / ENGINEERING</p>
+          <h2 className="mt-4 text-sm font-semibold tracking-[0.1em]" id="footer-company">{company.legalName.toUpperCase()}</h2>
           <ul className="mt-6 flex flex-wrap gap-x-4 gap-y-2 text-sm text-white/65">
             {company.values.map((value) => <li key={value}>{value}</li>)}
           </ul>
