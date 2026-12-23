@@ -4,7 +4,6 @@ import { SectionHeading } from "@/components/ui/section-heading";
 import { company } from "@/data/company";
 
 const contactItems = [
-  { label: "Phone", value: company.contact.phone, href: `tel:${company.contact.phone.replaceAll("-", "")}`, icon: Phone },
   { label: "Email", value: company.contact.email, href: `mailto:${company.contact.email}`, icon: Mail },
 ];
 
@@ -14,6 +13,17 @@ export function ContactInformation() {
       <Container>
         <SectionHeading eyebrow="CONTACT INFORMATION" title="Reach SAT directly." />
         <div className="mt-12 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
+          <div className="border bg-[var(--color-surface-raised)] p-7">
+            <Phone aria-hidden="true" className="size-5 text-[var(--color-accent)]" />
+            <p className="mt-10 font-mono text-xs font-semibold tracking-[0.14em] text-[var(--color-text-muted)]">PHONE</p>
+            <div className="mt-3 space-y-2 text-lg font-semibold">
+              {[company.contact.phone, company.contact.additionalPhone].map((phone) => (
+                <a className="block break-words text-[var(--color-ink)] transition-colors hover:text-[var(--color-accent)] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--color-focus)]" href={`tel:${phone.replaceAll("-", "")}`} key={phone}>
+                  {phone}
+                </a>
+              ))}
+            </div>
+          </div>
           {contactItems.map(({ label, value, href, icon: Icon }) => (
             <a className="group border bg-[var(--color-surface-raised)] p-7 transition-colors hover:bg-[var(--color-surface-subtle)] focus-visible:outline-2 focus-visible:outline-offset-[-2px] focus-visible:outline-[var(--color-focus)]" href={href} key={label}>
               <Icon aria-hidden="true" className="size-5 text-[var(--color-accent)]" />

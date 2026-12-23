@@ -11,7 +11,7 @@ export type TechnologyGroup = {
 export const avionicsProtocols = ["ARINC-429", "ARINC-717", "ARINC-818", "MIL-STD-1553B"] as const;
 export const avionicsEngineering = ["Avionics bus integration", "Interface definition", "Interface systems", "Hardware/software integration"] as const;
 
-export const programmingLanguages = ["C", "C++", "Python", "C#", "MATLAB", "LabVIEW"] as const;
+export const programmingLanguages = ["C", "C++", "Python", "C#", "MATLAB", "LABVIEW"] as const;
 export const embeddedPlatforms = ["ARM", "PowerPC", "SBC", "SoCs"] as const;
 export const embeddedSoftwareFoundations = ["Device drivers"] as const;
 export const hardwareSoftwareInterfaces = ["I2C", "SPI", "GPIO", "UART", "Avionics protocol drivers"] as const;
